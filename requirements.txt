@@ -1,0 +1,19 @@
+# Dépendances pour Phone Remover
+# Outil moderne de gestion iOS
+
+# Interface graphique (tkinter est inclus avec Python)
+# tkinter est généralement inclus avec Python, mais peut nécessiter:
+# Ubuntu/Debian: sudo apt-get install python3-tk
+# macOS: Inclus avec Python
+# Windows: Inclus avec Python
+
+# Gestion des appareils iOS (optionnel - nécessite libimobiledevice)
+# pymobiledevice3>=3.0.0
+
+# Utilitaires
+pathlib2>=2.3.7; python_version < '3.4'
+
+# Note: Pour une utilisation complète, installer libimobiledevice
+# macOS: brew install libimobiledevice
+# Linux: apt-get install libimobiledevice6
+

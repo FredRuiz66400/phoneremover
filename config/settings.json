@@ -1,0 +1,86 @@
+{
+  "app": {
+    "name": "Phone Remover",
+    "version": "1.0.0",
+    "description": "Outil moderne de gestion iOS"
+  },
+  "features": {
+    "dailyTools": [
+      {
+        "id": "backup-restore",
+        "name": "Backup/Restore",
+        "enabled": true
+      },
+      {
+        "id": "virtual-location",
+        "name": "VirtualLocation",
+        "enabled": true
+      },
+      {
+        "id": "realtime-screen",
+        "name": "Realtime Screen",
+        "enabled": true
+      },
+      {
+        "id": "erase-data",
+        "name": "Erase All Data",
+        "enabled": true
+      },
+      {
+        "id": "transfer-data",
+        "name": "Transfer Data",
+        "enabled": true
+      },
+      {
+        "id": "clean-garbage",
+        "name": "Clean Garbage",
+        "enabled": true
+      },
+      {
+        "id": "delete-invalid-icon",
+        "name": "Delete Invalid Icon",
+        "enabled": true
+      }
+    ],
+    "systemTools": [
+      {
+        "id": "reboot",
+        "name": "Reboot iDevice",
+        "enabled": true
+      },
+      {
+        "id": "shutdown",
+        "name": "Turn Off iDevice",
+        "enabled": true
+      },
+      {
+        "id": "ssh",
+        "name": "SSH",
+        "enabled": true
+      },
+      {
+        "id": "realtime-log",
+        "name": "Realtime Log",
+        "enabled": true
+      },
+      {
+        "id": "screen-recording",
+        "name": "Screen Recording",
+        "enabled": true
+      }
+    ]
+  },
+  "ui": {
+    "theme": "modern",
+    "language": "fr"
+  },
+  "network": {
+    "enabled": false,
+    "description": "Fonctionnalités réseau désactivées"
+  },
+  "payment": {
+    "enabled": false,
+    "description": "Système de paiement désactivé"
+  }
+}
+
